@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07111f" />
+  <title>For Pihu — From Subhasis ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stars"></div>
+  <div class="grain"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="lantern lantern-left">✦</div>
+      <div class="lantern lantern-right">✦</div>
+
+      <div class="hero-content">
+        <p class="eyebrow">A tiny website for a very important person</p>
+        <h1>Hey, <span>Pihu.</span></h1>
+        <p class="subtitle">Don't ask why this exists. Just press the button. 😌</p>
+
+        <button class="enter-btn" id="enterBtn">
+          <span>Enter our little world</span>
+          <b>✦</b>
+        </button>
+
+        <p class="hint">🎵 Music begins when you enter</p>
+      </div>
+
+      <div class="moon"></div>
+      <div class="mosque">
+        <div class="dome"></div>
+        <div class="minaret m1"></div>
+        <div class="minaret m2"></div>
+        <div class="minaret m3"></div>
+      </div>
+    </section>
+
+    <section class="story hidden" id="story">
+      <div class="section-inner">
+        <p class="eyebrow reveal">First of all...</p>
+        <h2 class="reveal">This is <em>not</em> a love story.</h2>
+        <p class="lead reveal">
+          It's the much more chaotic story of two people who somehow became
+          best friends and decided that normal conversations were optional.
+        </p>
+
+        <div class="memory-grid">
+          <article class="memory reveal">
+            <span>01</span>
+            <h3>The random talks</h3>
+            <p>From completely sensible conversations to absolute nonsense in approximately 4 seconds.</p>
+          </article>
+          <article class="memory reveal">
+            <span>02</span>
+            <h3>The inside jokes</h3>
+            <p>Things that make zero sense to everyone else somehow become the funniest things ever.</p>
+          </article>
+          <article class="memory reveal">
+            <span>03</span>
+            <h3>The "I'm fine" moments</h3>
+            <p>Best friends somehow know when "I'm fine" definitely does not mean fine.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section hidden" id="quote">
+      <div class="section-inner centered">
+        <div class="ornament">☾ ✦ ☽</div>
+        <blockquote class="reveal">
+          “Some people enter your life quietly and somehow become part of your favorite memories.”
+        </blockquote>
+        <p class="reveal">And yeah... you're one of those people.</p>
+      </div>
+    </section>
+
+    <section class="photos hidden" id="photos">
+      <div class="section-inner">
+        <p class="eyebrow reveal">A little scrapbook</p>
+        <h2 class="reveal">Our <em>memories</em></h2>
+        <p class="photo-note reveal">Replace these placeholders with your own photos.</p>
+
+        <div class="photo-grid">
+          <div class="photo-card tall reveal">
+            <div class="photo-placeholder">YOUR<br>PHOTO<br>01</div>
+            <span>One of those days ✨</span>
+          </div>
+          <div class="photo-card reveal">
+            <div class="photo-placeholder">YOUR<br>PHOTO<br>02</div>
+            <span>Certified chaos</span>
+          </div>
+          <div class="photo-card reveal">
+            <div class="photo-placeholder">YOUR<br>PHOTO<br>03</div>
+            <span>Another memory</span>
+          </div>
+          <div class="photo-card wide reveal">
+            <div class="photo-placeholder">YOUR<br>PHOTO<br>04</div>
+            <span>And there will be many more...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="message hidden" id="message">
+      <div class="section-inner centered">
+        <p class="eyebrow reveal">Okay, serious moment.</p>
+        <h2 class="reveal">A message for <em>you</em></h2>
+
+        <div class="letter reveal">
+          <div class="letter-top">✦</div>
+          <p>
+            I don't always say it, but I'm genuinely glad you're in my life.
+            Thank you for the random conversations, the laughs, the support,
+            the ridiculous moments, and for simply being you.
+          </p>
+          <p>
+            Whatever has been bothering you lately, I hope you remember that
+            bad days don't define you. You're allowed to have them, take a
+            breath, and start again.
+          </p>
+          <p class="signature">— Subhasis, your permanently annoying bestie ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final hidden" id="final">
+      <div class="final-glow"></div>
+      <div class="section-inner centered">
+        <div class="lantern-big">✦</div>
+        <p class="eyebrow reveal">One last thing...</p>
+        <h2 class="reveal">Now <em>smile.</em></h2>
+        <p class="lead reveal">Because Subhasis made an entire website just to get one smile from Pihu. 😌</p>
+        <button class="smile-btn reveal" id="smileBtn">Okay, I smiled ✨</button>
+        <p class="tiny reveal" id="secret">Good. Mission accomplished.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="music-player" id="musicPlayer">
+    <button id="musicBtn" aria-label="Play or pause music">▶</button>
+    <div>
+      <strong>Maafi — Pritam &amp; Pedro</strong>
+      <span id="musicStatus">Add your licensed copy as assets/song.mp3</span>
+    </div>
+    <div class="equalizer" id="equalizer"><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <audio id="music" loop preload="auto">
+    <source src="assets/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
